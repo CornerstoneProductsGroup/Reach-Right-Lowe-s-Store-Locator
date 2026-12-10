@@ -2729,12 +2729,6 @@
     "lat": 32.966,
     "lng": -96.345
   },
-  "3573": {
-    "name": "Lowe's Home Improvement",
-    "address": "3500 W Airport Freeway, Irving, TX 75062",
-    "lat": 32.833252,
-    "lng": -96.996007
-  },
   "3576": {
     "name": "Lowe's Home Improvement",
     "address": "481 West Boyce Street, Manning, SC 29102",
@@ -2746,23 +2740,5 @@
     "address": "3015 S Horner Boulevard, Sanford, NC 27332",
     "lat": 35.452834,
     "lng": -79.134788
-  },
-  "3640": {
-    "name": "Lowe's Home Improvement",
-    "address": "101 Verdae Blvd., Suite 200, Greenville, SC 29607",
-    "lat": 34.82072,
-    "lng": -82.338
-  },
-  "3643": {
-    "name": "Lowe's Home Improvement",
-    "address": "3729 Battleground Ave, Greensboro, NC 27410",
-    "lat": 36.13203693406749,
-    "lng": -79.85771421994498
-  },
-  "3645": {
-    "name": "Lowe's Home Improvement",
-    "address": "6275 University Drive, Huntsville, AL 35806",
-    "lat": 34.74156,
-    "lng": -86.67859
   }
 }
